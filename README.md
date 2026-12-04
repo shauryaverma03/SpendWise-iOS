@@ -1,115 +1,175 @@
 
 <div align="center">
 
-  <img src="images/banner.png" alt="SpendWise Banner" width="100%"/>
+# 💳 SpendWise
 
-  # 💳 SpendWise
+### Personal Finance & Expense Tracker for iOS
 
-  ### Track Expenses · Manage Income · Build Better Financial Habits
+**Take control of your money, track expenses, and build better financial habits.**
 
-  ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
-  ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-  ![UIKit](https://img.shields.io/badge/UIKit-147EFB?style=for-the-badge&logo=apple&logoColor=white)
-  ![Xcode](https://img.shields.io/badge/Xcode-1575F9?style=for-the-badge&logo=xcode&logoColor=white)
-  ![Status](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+![UIKit](https://img.shields.io/badge/UIKit-007AFF?style=for-the-badge)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
+![Architecture](https://img.shields.io/badge/Architecture-MVVM-7C6BFF?style=for-the-badge)
+![Storyboard](https://img.shields.io/badge/Storyboard-Auto_Layout-orange?style=for-the-badge)
 
-  A native iOS personal finance management application designed to simplify everyday financial management through a clean and intuitive user interface.
+<img src="screenshots/banner.png" alt="SpendWise Application Banner" width="100%">
 
 </div>
 
 ---
 
-## 📖 Overview
+## 📖 About the Project
 
-**SpendWise** is a native iOS application designed to help users manage their personal finances, track daily expenses, monitor income, and develop better financial habits.
+SpendWise is a native iOS personal finance and expense tracking application developed using Swift, UIKit, and Storyboard.
 
-The application is being developed using Swift, UIKit, Storyboard, and Auto Layout, with a focus on intuitive navigation, consistent design, reusable UI components, and responsive layouts.
+The application provides a simple and visually intuitive interface for viewing income, expenses, transaction history, and spending patterns. It brings essential financial information together in one place through an interactive dashboard and category-based analytics.
 
-SpendWise aims to provide a centralized platform where users can understand their financial activities and make more informed spending decisions.
+The project demonstrates practical implementation of iOS development concepts, including Storyboard-based UI development, Auto Layout, navigation controllers, tab bar controllers, custom table view cells, data visualization, and the MVVM architectural pattern.
 
-> 🚧 This project is currently under active development. The core user interface and navigation structure have been implemented, while authentication, transaction management, data persistence, and analytics are planned for future releases.
-
----
-
-## 🎨 Product Design Concept
-
-<div align="center">
-  <img src="images/app-preview.png" alt="SpendWise Product Design Concept" width="100%"/>
-</div>
-
-*Promotional design concept illustrating the intended application experience. Some screens and features shown are planned for future development.*
+SpendWise was developed as an academic iOS development project with a focus on usability, modularity, and native mobile application development.
 
 ---
 
-## 📱 Application Screenshots
+## 🎯 Project Objectives
 
-### Welcome & Authentication
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center"><b>Welcome Screen</b></td>
-      <td align="center"><b>Login Screen</b></td>
-      <td align="center"><b>Sign Up Screen</b></td>
-    </tr>
-    <tr>
-      <td><img src="images/welcome-screen.png" width="250" alt="Welcome Screen"/></td>
-      <td><img src="images/login-screen.png" width="250" alt="Login Screen"/></td>
-      <td><img src="images/signup-screen.png" width="250" alt="Sign Up Screen"/></td>
-    </tr>
-  </table>
-</div>
-
-### Home Dashboard
-
-<div align="center">
-  <img src="images/dashboard-screen.png" width="300" alt="SpendWise Dashboard"/>
-</div>
-
-The dashboard is designed to provide a centralized overview of financial activities, including:
-
-- Total available balance
-- Income overview
-- Expense overview
-- Quick action cards
-- Recent transactions section
-- Bottom tab navigation
-
-The current dashboard displays demonstration data.
+- Develop a native iOS application using Swift and UIKit.
+- Design responsive interfaces using Storyboard and Auto Layout.
+- Implement navigation between multiple view controllers.
+- Display financial summaries and transaction history.
+- Visualize category-wise spending through a custom donut chart.
+- Implement reusable UI components.
+- Apply the MVVM architecture to separate presentation and data logic.
+- Provide a consistent and user-friendly mobile experience.
 
 ---
 
 ## ✨ Features
 
-### Implemented UI Features
+### 🚀 Onboarding
 
-- Modern onboarding screen
-- Login interface
-- Account registration interface
-- Email and password input fields
-- Financial overview dashboard
-- Income and expense summary cards
-- Quick action cards
-- Recent transactions section layout
-- Tab bar navigation
-- Custom icons using SF Symbols
-- Storyboard-based screen navigation
-- Consistent purple-themed visual design
+- Dedicated welcome screen.
+- SpendWise branding and financial illustrations.
+- Get Started button.
+- Navigation to login and registration screens.
 
-### Planned Functional Features
+### 🔐 Login and Registration
 
-- User authentication
-- Add, edit, and delete expenses
-- Income management
-- Transaction categorization
-- Automatic balance calculation
-- Transaction history and filtering
-- Financial reports and analytics
-- Monthly budget management
-- Local data persistence
-- Profile management
-- Spending notifications
-- Dark mode support
+- Email and password input fields.
+- User registration interface.
+- Full name, email, password, and confirm password fields.
+- Navigation between login and registration screens.
+- Password recovery interface.
+
+> Authentication screens are part of the current prototype. Production-level authentication and backend integration are planned for future development.
+
+### 🏠 Financial Dashboard
+
+- Total available balance.
+- Income and expense summaries.
+- Recent transaction overview.
+- Quick action interfaces for adding income and expenses.
+- Reports shortcut.
+- Clean card-based financial interface.
+
+### 📋 Transaction History
+
+- Transaction list using UITableView.
+- Custom reusable transaction cells.
+- Income and expense categorization.
+- All, Income, and Expenses filter options.
+- Category-specific transaction icons.
+- Color-coded transaction amounts.
+- Transaction date and time display.
+- Monthly financial summary.
+
+### 📊 Spending Analytics
+
+- Total expense overview.
+- Expense-to-income percentage.
+- Month, Quarter, and Year selection interface.
+- Custom donut chart visualization.
+- Category-wise spending breakdown.
+- Color-coded spending categories.
+- Financial insights presented through visual components.
+
+### 👤 User Profile
+
+- User avatar.
+- Username and email display.
+- Account settings interface.
+- Edit Profile option.
+- Notifications option.
+- Currency preference option.
+- Logout navigation to the welcome screen.
+
+### 🧭 Application Navigation
+
+- UINavigationController-based navigation.
+- UITabBarController for primary application screens.
+- Storyboard segues for screen transitions.
+- Four main navigation tabs:
+  - Home
+  - History
+  - Analytics
+  - Profile
+
+---
+
+## 📱 Application Screenshots
+
+### Onboarding & Authentication
+
+<table>
+  <tr>
+    <th>Welcome Screen</th>
+    <th>Login Screen</th>
+    <th>Sign Up Screen</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/welcome-screen.png" alt="Welcome Screen" width="250">
+    </td>
+    <td align="center">
+      <img src="screenshots/login-screen.png" alt="Login Screen" width="250">
+    </td>
+    <td align="center">
+      <img src="screenshots/signup-screen.png" alt="Sign Up Screen" width="250">
+    </td>
+  </tr>
+</table>
+
+### Dashboard & Financial Management
+
+<table>
+  <tr>
+    <th>Home Dashboard</th>
+    <th>Transaction History</th>
+    <th>Spending Analytics</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/dashboard-screen.png" alt="Dashboard Screen" width="250">
+    </td>
+    <td align="center">
+      <img src="screenshots/history-screen.png" alt="Transaction History" width="250">
+    </td>
+    <td align="center">
+      <img src="screenshots/analytics-screen.png" alt="Analytics Screen" width="250">
+    </td>
+  </tr>
+</table>
+
+### User Profile & Account Settings
+
+<div align="center">
+
+<img src="screenshots/profile-screen.png" alt="Profile Screen" width="270">
+
+<p><b>Profile, Account Settings and Logout</b></p>
+
+</div>
 
 ---
 
@@ -119,74 +179,155 @@ The current dashboard displays demonstration data.
 |------------|---------|
 | Swift | Primary programming language |
 | UIKit | Native iOS user interface development |
-| Xcode | Development and debugging environment |
-| Storyboard | Visual interface development |
-| Auto Layout | Adaptive screen layouts |
-| SF Symbols | Native Apple iconography |
-| UINavigationController | Screen navigation |
+| Xcode | Integrated development environment |
+| Storyboard | Visual interface design and navigation |
+| Auto Layout | Responsive UI and constraint management |
+| MVVM | Separation of presentation and data logic |
+| UITableView | Transaction history display |
+| UITableViewCell | Custom reusable transaction cells |
+| UIStackView | Structured and flexible UI layouts |
 | UITabBarController | Main application navigation |
-| UIStackView | Structured UI component arrangement |
+| UINavigationController | Screen navigation management |
+| UISegmentedControl | Filter and period selection interfaces |
+| UIView | Custom cards and visual components |
+| SF Symbols | Native system icons |
+| Asset Catalog | Application images and visual assets |
 | Git & GitHub | Version control and source code management |
 
 ---
 
 ## 🏗️ Application Architecture
 
-SpendWise currently follows a storyboard-based UIKit structure, using view controllers, navigation controllers, and tab bar controllers to organize application screens.
+SpendWise follows the Model-View-ViewModel (MVVM) architectural pattern in its transaction history and analytics modules.
 
-### Application Navigation Flow
+This approach separates financial data, presentation logic, and user interface components, making the application easier to maintain and extend.
 
 ```mermaid
 flowchart TD
-    A[Launch Screen] --> B[Welcome Screen]
-    B --> C[Login Screen]
-    B --> D[Sign Up Screen]
-    C --> E[Tab Bar Controller]
-    D --> E
-    E --> F[Home Dashboard]
-    E --> G[Transaction History]
-    E --> H[Analytics]
-    E --> I[Profile]
-    F -. Planned .-> J[Add Expense]
-    F -. Planned .-> K[Add Income]
-    F -. Planned .-> L[Financial Reports]
+    A[User Interaction] --> B[View / Storyboard]
+    B --> C[View Controller]
+    C --> D[ViewModel]
+    D --> E[Model]
+    E --> D
+    D --> C
+    C --> B
 ```
 
-The History, Analytics, and Profile tabs are part of the intended application structure, with their functionality still under development.
+### Model
+
+The Model represents the application's financial data and transaction information.
+
+**Example:**
+
+- Transaction.swift
+- Transaction category
+- Transaction amount
+- Transaction date
+- Income and expense information
+
+### View
+
+The View represents the visual interface displayed to the user.
+
+**Components include:**
+
+- Main.storyboard
+- UILabel
+- UIButton
+- UITextField
+- UIImageView
+- UITableView
+- UIStackView
+- UISegmentedControl
+- Custom financial cards
+- DonutChartView
+
+### ViewModel
+
+The ViewModel manages presentation-related data and financial calculations.
+
+**Files include:**
+
+- HistoryViewModel.swift
+- AnalyticsViewModel.swift
+
+**Responsibilities include:**
+
+- Preparing transaction data.
+- Managing transaction filtering.
+- Preparing financial summaries.
+- Organizing category-wise spending information.
+- Providing data for analytics visualization.
+
+### View Controller
+
+View controllers connect the Storyboard interface with application logic and manage user interactions.
+
+**Files include:**
+
+- ViewController.swift
+- HistoryViewController.swift
+- AnalyticsViewController.swift
+- ProfileViewController.swift
+
+---
+
+## 🔄 Application Navigation Flow
+
+```mermaid
+flowchart TD
+    A[Launch Application] --> B[Welcome Screen]
+    B --> C[Login Screen]
+    B --> D[Sign Up Screen]
+
+    C --> E[Main Tab Bar Controller]
+    D --> E
+
+    E --> F[Home Dashboard]
+    E --> G[Transaction History]
+    E --> H[Spending Analytics]
+    E --> I[User Profile]
+
+    I --> J[Logout]
+    J --> B
+```
 
 ---
 
 ## 🧩 Storyboard Architecture
 
-<div align="center">
-  <img src="images/storyboard-architecture.png" width="100%" alt="Xcode Storyboard Architecture"/>
-</div>
+The application interface is designed using Xcode Interface Builder and Storyboard.
 
-The application uses Xcode Storyboard to manage:
-
-- View controller relationships
-- Screen transitions
-- Navigation hierarchy
-- Tab bar controller relationships
-- Interface components
-- Auto Layout constraints
-
----
-
-## 💻 Development Preview
+Storyboard manages the application's view controllers, navigation relationships, UI components, and screen transitions.
 
 <div align="center">
-  <img src="images/development-preview.png" width="100%" alt="SpendWise Development in Xcode"/>
+
+<img src="screenshots/storyboard-architecture.png" alt="SpendWise Storyboard Architecture" width="100%">
+
+<p><b>Complete Storyboard and View Controller Navigation Structure</b></p>
+
 </div>
 
-The user interface is developed using Xcode Interface Builder with UIKit components, custom views, stack views, labels, buttons, image views, and layout constraints.
+### View Controllers
+
+| Screen | Responsibility |
+|--------|----------------|
+| Welcome | Application introduction and onboarding |
+| Login | Login interface |
+| Sign Up | User registration interface |
+| Dashboard | Financial overview and recent transactions |
+| History | Transaction list and filtering |
+| Analytics | Expense visualization and spending breakdown |
+| Profile | User information, settings, and logout |
+
+The application contains seven primary screens, supported by navigation and tab bar controllers.
 
 ---
 
 ## 📂 Project Structure
 
 ```text
-SpendWise-iOS/
+SpendWise/
 │
 ├── practice.xcodeproj/
 │
@@ -194,208 +335,380 @@ SpendWise-iOS/
 │   ├── AppDelegate.swift
 │   ├── SceneDelegate.swift
 │   ├── ViewController.swift
+│   │
+│   ├── HistoryViewController.swift
+│   ├── HistoryViewModel.swift
+│   │
+│   ├── AnalyticsViewController.swift
+│   ├── AnalyticsViewModel.swift
+│   │
+│   ├── ProfileViewController.swift
+│   │
+│   ├── Transaction.swift
+│   ├── TransactionCell.swift
+│   ├── DonutChartView.swift
+│   │
+│   ├── Info.plist
 │   ├── Assets.xcassets/
-│   ├── Main.storyboard
-│   ├── LaunchScreen.storyboard
-│   └── Info.plist
+│   │
+│   └── Base.lproj/
+│       ├── Main.storyboard
+│       └── LaunchScreen.storyboard
 │
-├── images/
+├── screenshots/
 │   ├── banner.png
-│   ├── app-preview.png
 │   ├── welcome-screen.png
 │   ├── login-screen.png
 │   ├── signup-screen.png
 │   ├── dashboard-screen.png
-│   ├── development-preview.png
+│   ├── history-screen.png
+│   ├── analytics-screen.png
+│   ├── profile-screen.png
 │   └── storyboard-architecture.png
+│
+├── docs/
+│   └── SpendWise_Final_Project_Report.pdf
 │
 ├── .gitignore
 └── README.md
 ```
 
-Storyboard files may be located inside the `Base.lproj` directory depending on the Xcode project configuration.
+---
+
+## 📊 Sample Financial Data
+
+The application uses demonstration financial data to showcase its dashboard, transaction history, and analytics capabilities.
+
+### Financial Overview
+
+| Financial Metric | Amount |
+|------------------|-------:|
+| Total Income | ₹35,000 |
+| Total Expenses | ₹10,500 |
+| Available Balance | ₹24,500 |
+| Expense-to-Income Ratio | 30% |
+
+### Category-wise Expenses
+
+| Category | Amount | Percentage |
+|----------|-------:|-----------:|
+| Rent | ₹7,200 | 68.57% |
+| Shopping | ₹2,500 | 23.81% |
+| Food & Dining | ₹450 | 4.29% |
+| Transport | ₹350 | 3.33% |
+| **Total** | **₹10,500** | **100%** |
+
+### Financial Calculations
+
+**Available Balance**
+
+```text
+Available Balance = Total Income - Total Expenses
+
+₹35,000 - ₹10,500 = ₹24,500
+```
+
+**Expense-to-Income Percentage**
+
+```text
+Expense Percentage = (Total Expenses / Total Income) × 100
+
+(10,500 / 35,000) × 100 = 30%
+```
+
+**Category-wise Spending Percentage**
+
+```text
+Category Percentage = (Category Expense / Total Expenses) × 100
+```
 
 ---
 
-## 🎨 UI Design Principles
+## 📈 Custom Donut Chart
 
-SpendWise focuses on creating a simple and visually consistent financial management experience.
+SpendWise includes a custom donut chart component for visualizing category-wise expenses.
 
-| Design Element | Description |
-|----------------|-------------|
-| Primary Color | Purple-inspired financial theme |
-| Background | Minimal light background |
-| Typography | Native iOS system fonts |
-| Components | Rounded cards and buttons |
-| Icons | SF Symbols and custom illustrations |
-| Navigation | Native iOS navigation patterns |
-| Layout | Stack views and Auto Layout constraints |
+The chart presents financial information in a visual format that allows users to understand how their spending is distributed across different categories.
+
+### Chart Features
+
+- Category-specific colors.
+- Proportional spending segments.
+- Total expense display at the center.
+- Spending category legend.
+- Reusable custom UIView component.
+
+### Chart Color Scheme
+
+| Category | Color |
+|----------|-------|
+| Rent | 🟣 Purple |
+| Shopping | 🟠 Orange |
+| Food & Dining | 🟢 Green |
+| Transport | 🔵 Blue |
+
+The custom chart component is implemented in `DonutChartView.swift`.
 
 ---
 
-## 🚀 Getting Started
+## 🎨 UI/UX Design
+
+SpendWise uses a modern, minimal, card-based design inspired by contemporary financial applications.
+
+### Design Principles
+
+- Consistent visual hierarchy.
+- Minimal and intuitive interfaces.
+- Rounded financial cards.
+- Clear typography.
+- Native iOS navigation patterns.
+- Color-coded financial information.
+- Reusable visual components.
+- Constraint-based responsive layouts.
+
+### Application Color Palette
+
+| Color | Usage |
+|-------|-------|
+| Purple | Primary branding and financial cards |
+| Dark Navy | Headings and primary text |
+| Light Gray | Application background |
+| White | Cards and input fields |
+| Green | Income and positive transactions |
+| Red | Expenses and logout |
+| Orange | Expense category icons |
+| Blue | Navigation and chart elements |
+
+---
+
+## 🧠 iOS Development Concepts Implemented
+
+This project demonstrates the practical implementation of the following iOS development concepts:
+
+- Swift programming fundamentals
+- Object-oriented programming
+- UIKit framework
+- UIViewController lifecycle
+- viewDidLoad()
+- Storyboard and Interface Builder
+- IBOutlet connections
+- Storyboard segues
+- Auto Layout constraints
+- Safe Area Layout Guide
+- UIStackView
+- UIScrollView
+- UINavigationController
+- UITabBarController
+- UITableView
+- UITableViewDataSource
+- UITableViewDelegate
+- Custom UITableViewCell
+- Cell reuse
+- UISegmentedControl
+- Custom UIView components
+- Financial data modeling
+- MVVM architecture
+- Data filtering
+- Data visualization
+- Asset management
+- Programmatic UI customization
+- Git version control
+
+---
+
+## ⚙️ Getting Started
 
 ### Prerequisites
 
-- macOS
-- Xcode
-- Swift
-- iOS Simulator or compatible iPhone
-- Git
+Before running the application, ensure that you have:
 
-### 1. Clone the Repository
+- A Mac running macOS.
+- Xcode installed.
+- Swift development environment.
+- An available iOS Simulator.
+- Git installed.
 
-```bash
-git clone https://github.com/shauryaverma03/SpendWise-iOS.git
-```
-
-### 2. Navigate to the Project
+### Step 1: Clone the Repository
 
 ```bash
-cd SpendWise-iOS
+git clone https://github.com/shauryaverma03/SpendWise.git
 ```
 
-### 3. Open in Xcode
+### Step 2: Navigate to the Project
+
+```bash
+cd SpendWise
+```
+
+### Step 3: Open the Xcode Project
 
 ```bash
 open practice.xcodeproj
 ```
 
-### 4. Run the Application
+Alternatively, open Xcode and select the `practice.xcodeproj` file manually.
 
-1. Open the project in Xcode.
-2. Select an available iPhone simulator.
-3. Select the application target.
-4. Press `Command + R` to build and run.
-5. Explore the application interface.
+### Step 4: Select an iOS Simulator
 
-For physical device testing, configure the signing team under Signing & Capabilities.
+Select an available iPhone simulator from the Xcode toolbar.
+
+### Step 5: Build and Run
+
+Press:
+
+```text
+Command + R
+```
+
+Alternatively, click the Run button in Xcode.
+
+The application will launch in the selected iOS Simulator.
 
 ---
 
-## 🗺️ Development Roadmap
+## 📲 How to Use
 
-### Phase 1 — UI & Navigation
+1. Launch the SpendWise application.
+2. Select Get Started or Log in.
+3. Navigate through the login or registration interface.
+4. Open the financial dashboard.
+5. View the available balance, income, and expenses.
+6. Navigate to the History tab to explore transactions.
+7. Use the transaction filter options.
+8. Open the Analytics tab to view spending breakdowns.
+9. Navigate to the Profile tab to view account settings.
+10. Select Logout to return to the welcome screen.
 
-- [x] Project initialization
+---
+
+## 🧪 Testing and Validation
+
+The application can be tested using the Xcode iOS Simulator.
+
+### Testing Checklist
+
+| Test Case | Expected Behavior |
+|-----------|-------------------|
+| Application launch | Welcome screen appears |
+| Get Started button | Registration screen opens |
+| Login navigation | Login screen opens |
+| Registration navigation | Sign-up screen opens |
+| Tab bar navigation | Selected screen appears |
+| Dashboard display | Financial summary is visible |
+| Transaction history | Transaction cells are displayed |
+| Transaction filtering | Relevant transaction types appear |
+| Analytics display | Donut chart and spending categories appear |
+| Profile display | User information and settings are visible |
+| Logout navigation | Welcome screen opens |
+| Auto Layout | UI components remain correctly positioned |
+| Text field input | Entered text remains visible |
+
+---
+
+## 📌 Current Project Status
+
+SpendWise is an academic iOS application prototype focused on demonstrating native iOS development, financial interfaces, navigation, and data visualization.
+
+### Implemented Components
+
 - [x] Welcome screen
-- [x] Login screen UI
-- [x] Sign up screen UI
-- [x] Dashboard UI
-- [x] Balance summary card
-- [x] Quick action cards
+- [x] Login interface
+- [x] Registration interface
+- [x] Financial dashboard
+- [x] Transaction history
+- [x] Custom transaction cells
+- [x] Transaction filtering
+- [x] Analytics screen
+- [x] Custom donut chart
+- [x] Category-wise spending breakdown
+- [x] Profile screen
 - [x] Tab bar navigation
-- [x] Recent transactions container
-- [ ] Complete transaction row components
-- [ ] Resolve remaining Auto Layout warnings
-- [ ] Test layouts across different iPhone sizes
+- [x] Storyboard navigation
+- [x] Logout navigation
+- [x] MVVM-based history and analytics modules
+- [x] Auto Layout constraints
+- [x] Project documentation
 
-### Phase 2 — Transaction Management
+### Current Limitations
 
-- [ ] Add expense functionality
-- [ ] Add income functionality
-- [ ] Transaction data model
-- [ ] Transaction history
-- [ ] Edit and delete transactions
-- [ ] Automatic balance calculation
-- [ ] Transaction categories
+- The application currently uses demonstration financial data.
+- Production-level user authentication is not integrated.
+- Account settings are primarily interface components.
+- Persistent financial data storage is not implemented.
+- Quick action interfaces require further functional integration.
+- Real-time bank account synchronization is not available.
+- Logout navigation does not represent server-side session termination.
 
-### Phase 3 — Authentication & Data Storage
+---
 
-- [ ] User authentication
-- [ ] Input validation
-- [ ] Password reset functionality
+## 🚀 Future Enhancements
+
+The following features can be implemented to extend SpendWise into a more comprehensive personal finance application:
+
+- [ ] Firebase Authentication or secure backend authentication
+- [ ] User registration and login validation
 - [ ] Secure session management
-- [ ] Local data persistence
-- [ ] Evaluate cloud synchronization
-
-### Phase 4 — Analytics & Budgeting
-
-- [ ] Spending visualization
-- [ ] Category-wise expense reports
-- [ ] Monthly financial summaries
-- [ ] Budget management
-- [ ] Financial insights
-- [ ] Report export
-
-### Phase 5 — Production Readiness
-
-- [ ] Dark mode
-- [ ] Accessibility improvements
-- [ ] Unit testing
-- [ ] UI testing
-- [ ] Performance optimization
-- [ ] Security review
-- [ ] App Store deployment
+- [ ] Functional password recovery
+- [ ] Core Data or SwiftData integration
+- [ ] Add, edit, and delete transactions
+- [ ] Shared financial data across all screens
+- [ ] Dynamic monthly, quarterly, and yearly analytics
+- [ ] Custom expense categories
+- [ ] Budget creation and monitoring
+- [ ] Savings goals
+- [ ] Recurring expense tracking
+- [ ] Financial reminders and notifications
+- [ ] Functional profile editing
+- [ ] Multiple currency support
+- [ ] PDF and CSV financial report export
+- [ ] Face ID and Touch ID authentication
+- [ ] Dark mode support
+- [ ] Cloud synchronization
+- [ ] Automated unit and UI testing
+- [ ] AI-powered spending insights
 
 ---
 
-## 🔐 Security Considerations
+## 📚 Project Documentation
 
-Future implementations will focus on:
+The final project report contains information about the application, objectives, methodology, technology stack, architecture, implementation, screenshots, and future scope.
 
-- Secure authentication
-- Keychain-based credential and token storage
-- Input validation
-- Protection of sensitive financial information
-- Secure network communication
-- Responsible handling of user data
+<div align="center">
 
-The current version is a UI prototype and should not be used to store sensitive financial information.
+[![Project Report](https://img.shields.io/badge/Download-Final_Project_Report-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](docs/SpendWise_Final_Project_Report.pdf)
 
----
+</div>
 
-## 📚 Learning Objectives
-
-This project demonstrates practical experience with:
-
-- Native iOS application development
-- Swift programming
-- UIKit interface development
-- Storyboard-based navigation
-- Auto Layout and responsive design
-- View controller relationships
-- UIStackView and reusable interface components
-- Xcode debugging
-- Git-based version control
-- Mobile application design
+| Document | Details |
+|----------|---------|
+| Project Title | SpendWise – Personal Finance & Expense Tracker |
+| Project Type | Academic iOS Development Project |
+| Development Platform | iOS |
+| Programming Language | Swift |
+| UI Framework | UIKit |
+| Architecture | MVVM |
+| Interface Design | Storyboard |
+| Report Date | 27 November 2026 |
 
 ---
 
-## 🤝 Contributing
+## 🎓 Learning Outcomes
 
-Suggestions, feedback, and improvements are welcome.
+Through the development of SpendWise, I gained practical experience in:
 
-1. Fork the repository.
-2. Create a feature branch.
-
-```bash
-git checkout -b feature/your-feature
-```
-
-3. Commit your changes.
-
-```bash
-git commit -m "Add new feature"
-```
-
-4. Push your branch.
-
-```bash
-git push origin feature/your-feature
-```
-
-5. Open a pull request.
-
----
-
-## 📌 Project Status
-
-![Development](https://img.shields.io/badge/Development-Active-success?style=flat-square)
-![UI](https://img.shields.io/badge/UI-In%20Progress-blue?style=flat-square)
-![Platform](https://img.shields.io/badge/Platform-iOS-black?style=flat-square)
-
-SpendWise is an ongoing personal project focused on learning native iOS development and building a functional personal finance management application.
+- Building native iOS applications using Swift and UIKit.
+- Designing interfaces using Xcode Storyboard.
+- Creating and managing Auto Layout constraints.
+- Connecting Storyboard components with Swift code.
+- Managing navigation between multiple view controllers.
+- Implementing tab bar-based application navigation.
+- Developing reusable custom table view cells.
+- Modeling and presenting financial transaction data.
+- Applying the MVVM architectural pattern.
+- Creating custom data visualization components.
+- Debugging layout and application behavior.
+- Managing source code using Git and GitHub.
+- Preparing technical project documentation.
 
 ---
 
@@ -405,22 +718,58 @@ SpendWise is an ongoing personal project focused on learning native iOS developm
 
 ### Shaurya Verma
 
-Software Developer | Full Stack Development | iOS Development | Cloud & DevOps
+**Software Developer | iOS Development | Full Stack Development**
 
-<a href="https://github.com/shauryaverma03">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+Passionate about building practical software solutions, exploring modern technologies, and developing user-focused applications.
+
+[![GitHub](https://img.shields.io/badge/GitHub-shauryaverma03-181717?style=for-the-badge&logo=github)](https://github.com/shauryaverma03)
 
 </div>
 
 ---
 
+## 🤝 Contributions
+
+Suggestions, feedback, and improvements are welcome.
+
+To contribute:
+
+1. Fork the repository.
+2. Create a feature branch.
+3. Implement your changes.
+4. Commit your changes.
+5. Push the branch.
+6. Open a pull request.
+
+---
+
+## 🙏 Acknowledgements
+
+- Apple Developer Documentation
+- Swift Programming Language
+- UIKit Framework
+- Xcode and Interface Builder
+- Apple SF Symbols
+- Faculty members and academic mentors
+
+---
+
+## ⚠️ Disclaimer
+
+SpendWise is developed for academic and educational purposes.
+
+The financial information displayed in the application is demonstration data. The application is not connected to real bank accounts and does not provide professional financial advice.
+
+---
+
 <div align="center">
 
-### 💜 Spend smarter. Save better. Live wiser.
+### 💜 SpendWise
 
-If you find this project interesting, consider giving the repository a ⭐.
+**Track Smarter. Spend Better. Save More.**
 
-**Built with Swift & UIKit**
+Developed by **Shaurya Verma**
+
+⭐ If you find this project useful, consider starring the repository.
 
 </div>
